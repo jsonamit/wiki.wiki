@@ -20,7 +20,7 @@
 
       sudo bash nodesource_setup.sh
 
-**## How To Install Using NVM **
+**##How To Install Using NVM**
 
        sudo apt-get update
        sudo apt-get install build-essential libssl-dev
