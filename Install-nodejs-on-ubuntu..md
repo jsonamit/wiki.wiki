@@ -34,7 +34,11 @@
        nvm use 8.9.4
        node -v
 
-**## If you wish to default one of the versions, you can type:**
+**##If you wish to default one of the versions, you can type:**
 
       nvm alias default 8.9.4
       nvm use default
+
+**##Removing Node.js**
+
+      sudo apt-get remove nodejs
