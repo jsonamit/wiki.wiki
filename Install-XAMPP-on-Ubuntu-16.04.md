@@ -23,3 +23,11 @@
 **STEP 6:**
 
      ![](http://www.codebind.com/wp-content/uploads/2018/04/xampp-control-panel-.png)
+
+**STEP 7:To start XAMPP, execute this command**
+      	
+      sudo /opt/lampp/lampp start
+
+**STEP 8:To stop XAMPP, execute this command**
+
+      sudo /opt/lampp/lampp stop
