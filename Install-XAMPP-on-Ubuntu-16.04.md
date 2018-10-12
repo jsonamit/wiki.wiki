@@ -4,7 +4,7 @@
 
 ![](http://www.codebind.com/wp-content/uploads/2018/04/download-apache.png)
 
-**STEP 2. Open your Terminal and Change directory to the Downloads folder **
+**STEP 2. Open your Terminal and Change directory to the Downloads folder**
 
      cd Downloads
 
