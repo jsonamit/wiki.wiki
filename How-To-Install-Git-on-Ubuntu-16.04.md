@@ -14,29 +14,29 @@
 
 Next, on the right side of the page, right-click the Download ZIP button and copy the link address.
 
-    wget https://github.com/git/git/archive/v2.8.1.zip -O git.zip
+     wget https://github.com/git/git/archive/v2.8.1.zip -O git.zip
 
 **Unzip the file that you downloaded and move into the resulting directory by typing:**
    
-    unzip git.zip
-    cd git-*
+     unzip git.zip
+     cd git-*
 
 **Now, you can make the package and install it by typing these two commands:**
 
-   make prefix=/usr/local all
-   sudo make prefix=/usr/local install
+     make prefix=/usr/local all
+     sudo make prefix=/usr/local install
 
 **Now you can clone repository**
 
-   git clone https://github.com/git/git.git
+     git clone https://github.com/git/git.git
 
 **How To Set Up Git**
 
-   git config --global user.name "Your Name"
-   git config --global user.email "youremail@domain.com"
+     git config --global user.name "Your Name"
+     git config --global user.email "youremail@domain.com"
 
 **We can see all of the configuration**
 
-   git config --list
+     git config --list
 
 
