@@ -1,4 +1,4 @@
-**##Versions.**
+**Versions.**
 
 $ ng -v; node -v; npm -v
 
@@ -8,10 +8,10 @@ os: linux x64
 v8.1.2
 5.0.3
 
-**##install nodejs**
+**install nodejs**
 
     sudo apt-get install -y nodejs
 
-**##install @angular/cli**
+**install @angular/cli**
 
     sudo npm install -g @angular/cli
