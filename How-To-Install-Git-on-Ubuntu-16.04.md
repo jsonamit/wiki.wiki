@@ -11,6 +11,7 @@
 **After you have installed the necessary dependencies, you can go ahead and get the version of git you want by visiting the git project's mirror on GitHub.**
 
    ![](https://assets.digitalocean.com/articles/git_install_1604/change_branch.png)
+
 Next, on the right side of the page, right-click the Download ZIP button and copy the link address.
 
     wget https://github.com/git/git/archive/v2.8.1.zip -O git.zip
