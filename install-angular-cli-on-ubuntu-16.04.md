@@ -14,4 +14,4 @@ v8.1.2
 
 **##install @angular/cli**
 
-sudo npm install -g @angular/cli
+    sudo npm install -g @angular/cli
