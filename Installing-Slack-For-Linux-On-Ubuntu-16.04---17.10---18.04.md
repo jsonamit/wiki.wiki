@@ -5,6 +5,7 @@
 should be good if your system supports it.
 [https://slack.com/downloads/linux](  https://slack.com/downloads/linux)
   
+**Step 2:**
 
     ![](https://i0.wp.com/websiteforstudents.com/wp-content/uploads/2018/05/slack_ubuntu_install_2.png?resize=606%2C437&ssl=1)
 
