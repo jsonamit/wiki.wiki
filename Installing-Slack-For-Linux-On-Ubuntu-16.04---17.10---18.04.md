@@ -7,7 +7,7 @@ should be good if your system supports it.
   
 **Step 2:**
 
-    ![](https://i0.wp.com/websiteforstudents.com/wp-content/uploads/2018/05/slack_ubuntu_install_2.png?resize=606%2C437&ssl=1)
+![](https://i0.wp.com/websiteforstudents.com/wp-content/uploads/2018/05/slack_ubuntu_install_2.png?resize=606%2C437&ssl=1)
 
 **When Ubuntu Software opens, click Install to begin the installation.**
 
