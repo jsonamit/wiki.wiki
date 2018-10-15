@@ -1,8 +1,9 @@
 **Step 1: Install Slack DEB Package**
 
     To install Slack using its DEB package, simply go to this link below and select the .DEB version… 64-bit 
-    should be good if your system supports it.
-
+    
+should be good if your system supports it.
+[https://slack.com/downloads/linux](  https://slack.com/downloads/linux)
   
 
     ![](https://i0.wp.com/websiteforstudents.com/wp-content/uploads/2018/05/slack_ubuntu_install_2.png?resize=606%2C437&ssl=1)
