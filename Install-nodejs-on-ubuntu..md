@@ -30,7 +30,8 @@
        nvm ls-remote
 
 **As you can see, the newest LTS version at the time of this writing is v8.9.4. You can install that by typing**
- 
+        
+       nvm install 8.9.4
        nvm use 8.9.4
        node -v
 
