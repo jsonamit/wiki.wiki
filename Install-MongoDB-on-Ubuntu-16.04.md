@@ -24,4 +24,11 @@
 
     sudo ufw status
 
+**Other way to install mongodb**
 
+    sudo apt-get install mongodb
+    sudo apt-get update
+
+**Check the mongodb service start**
+
+    sudo service mongodb start
