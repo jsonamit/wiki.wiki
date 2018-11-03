@@ -4,13 +4,13 @@
 
   ls
 
-**if you want to make zip **
+**if you want to make zip**
 
-  _for adding all file in zip._
+  **for adding all file in zip.**
 
   zip -r zip_name.zip folder_name 
 
-  _for adding one file._
+  **for adding one file.**
 
   zip zip_name.zip file_name
 
