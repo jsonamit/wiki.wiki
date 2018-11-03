@@ -4,7 +4,7 @@
 
   ls
 
-**if you want to make zip**
+**if you want to make zip.**
 
   **for adding all file in zip.**
 
