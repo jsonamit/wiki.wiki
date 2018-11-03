@@ -18,4 +18,18 @@
 
   ls -a
  
-   
+**for making dir.**
+  
+  mkdir dir_name 
+
+**for remove dir.**
+
+  rmdir dir_name
+
+**if you have to create file**
+
+  nano 
+
+after type nano press enter then write your content.after typed all content press ctrl+x 
+then press y. after verse give the file name with extension.
+
