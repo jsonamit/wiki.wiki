@@ -14,6 +14,10 @@
 
   zip zip_name.zip file_name
 
+**for unzip file**
+
+  unzip zip_file_name.zip
+
 **if you want to check hidden files**
 
   ls -a
