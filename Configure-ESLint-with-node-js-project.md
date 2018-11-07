@@ -8,23 +8,23 @@
 
 **Step 3: Paste the below code to the .eslintrc file -**
 
- >           {
->  "parserOptions": {
->    "ecmaVersion": 8
->  },
- "extends": [
-   "airbnb/base"
- ],
- "env": {
-   "mocha": true
- },
- "globals": {
-   "expect": true
- },
- "rules": {
-   "import/no-extraneous-dependencies": ["error", {"devDependencies": true}]
- }
-}
+          {
+              "parserOptions": {
+              "ecmaVersion": 8
+              },
+                 "extends": [
+                 "airbnb/base"
+                  ],
+                 "env": {
+                        "mocha": true
+                        },
+                 "globals": {
+                            "expect": true
+                           },
+                 "rules": {
+                          "import/no-extraneous-dependencies": ["error", {"devDependencies": true}]
+                          }
+          }
 **Step 4: Now install eslint-config-airbnb-base and eslint-config-airbnb using below command for more info Visit Here**
 
      npm install eslint-config-airbnb --save-dev
