@@ -25,8 +25,7 @@
                           "import/no-extraneous-dependencies": ["error", {"devDependencies": true}]
                           }
           }
-**Step 4: Now install eslint-config-airbnb-base and eslint-config-airbnb using below command for more info Visit Here**
-
+**Step 4: Now install eslint-config-airbnb-base and eslint-config-airbnb using below command for more info [Visit Here](https://www.npmjs.com/package/eslint-config-airbnb-base)
      npm install eslint-config-airbnb --save-dev
      npx install-peerdeps --dev eslint-config-airbnb-base  
       
