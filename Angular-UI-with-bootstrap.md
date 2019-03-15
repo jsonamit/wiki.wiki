@@ -1,0 +1,1 @@
+[Angular UI with bootstrap](https://ng-bootstrap.github.io/#/components/rating/examples)
