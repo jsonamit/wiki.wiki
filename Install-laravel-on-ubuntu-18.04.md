@@ -1,0 +1,1 @@
+[Install laravel](https://linuxize.com/post/how-to-install-laravel-on-ubuntu-18-04/)
