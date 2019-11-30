@@ -1,5 +1,9 @@
 # Linux Command
 
+# Unrar file
+
+unrar x volname.part001.rar /dir1/*
+
 **for checking dir.**
 
   ls
