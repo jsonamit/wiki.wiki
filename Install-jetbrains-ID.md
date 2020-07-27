@@ -2,4 +2,4 @@ https://websiteforstudents.com/install-webstorm-java-ide-on-ubuntu-16-04-17-10-1
 
 sudo snap install webstorm --classic
 
-/opt/Webstorm-*/bin/webstorm.sh
+/opt/WebStorm-*/bin/webstorm.sh
