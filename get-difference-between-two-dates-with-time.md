@@ -19,3 +19,9 @@
             false
       }
 
+**Get full month from date**
+
+     const s = "2020-12-15 12:07";
+     const dateOneObj = new Date(s);
+     const smonth = dateOneObj.toLocaleString('default', { month: 'long' });
+
