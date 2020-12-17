@@ -6,3 +6,14 @@
       var d: any = moment.duration(ms);
       let mint = d._milliseconds / 60000;
       var hourDifference = Math.round(mint / 60);
+
+      **Compare two dates with JavaScript**
+
+      const dateStart = "2020-12-15 12:07:00";
+      const current = moment().format('YYYY-MM-DD HH:mm:ss');
+      if (dateStart  < current) {
+             true
+      } else { 
+            false
+      }
+
