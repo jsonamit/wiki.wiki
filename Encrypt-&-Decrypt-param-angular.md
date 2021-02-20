@@ -1,4 +1,7 @@
-**npm install crypto-js --save **
+**`step one.`**
+
+**npm install crypto-js --save**
+**npm install @types/crypto-js –save**
 
 ### import { Injectable } from '@angular/core';
 ### import * as CryptoJS from 'crypto-js';
