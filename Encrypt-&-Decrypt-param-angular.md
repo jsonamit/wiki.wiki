@@ -2,9 +2,9 @@
 ### import { Injectable } from '@angular/core';
 ### import * as CryptoJS from 'crypto-js';
 
-@Injectable({
-  providedIn: 'root'
-})
+### @Injectable({
+###   providedIn: 'root'
+### })
 
 ### export class EncrDecrService {
 ###   keys: string = '123456$#@$^@1ERF';
