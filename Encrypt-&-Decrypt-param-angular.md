@@ -7,24 +7,24 @@
   providedIn: 'root'
 })
 
-export class EncrDecrService {
-  keys: string = '123456$#@$^@1ERF';
+### export class EncrDecrService {
+###   keys: string = '123456$#@$^@1ERF';
 
-  constructor() { }
+###   constructor() { }
 
-  encrypt(value) {
-    var key = CryptoJS.enc.Utf8.parse(this.keys);
-    var iv = CryptoJS.enc.Utf8.parse(this.keys);
-    var encrypted = CryptoJS.AES.encrypt(CryptoJS.enc.Utf8.parse(value.toString()), key,
-      {
-        keySize: 128 / 8,
-        iv: iv,
-        mode: CryptoJS.mode.CBC,
-        padding: CryptoJS.pad.Pkcs7
-      });
+###   encrypt(value) {
+###     var key = CryptoJS.enc.Utf8.parse(this.keys);
+###     var iv = CryptoJS.enc.Utf8.parse(this.keys);
+###     var encrypted = CryptoJS.AES.encrypt(CryptoJS.enc.Utf8.parse(value.toString()), key,
+###       {
+###         keySize: 128 / 8,
+###         iv: iv,
+###         mode: CryptoJS.mode.CBC,
+###         padding: CryptoJS.pad.Pkcs7
+###       });
 
-    return encrypted.toString().trim().replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@');
-  }
+###     return encrypted.toString().trim().replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@');
+###   }
 
   decrypt(value) {
     value = value.replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/');
