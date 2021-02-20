@@ -26,18 +26,18 @@
 ###     return encrypted.toString().trim().replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@').replace('/', '@@@');
 ###   }
 
-  decrypt(value) {
-    value = value.replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/');
-    var key = CryptoJS.enc.Utf8.parse(this.keys);
-    var iv = CryptoJS.enc.Utf8.parse(this.keys);
-    var decrypted = CryptoJS.AES.decrypt(value, key, {
-      keySize: 128 / 8,
-      iv: iv,
-      mode: CryptoJS.mode.CBC,
-      padding: CryptoJS.pad.Pkcs7
-    });
+  ### decrypt(value) {
+###     value = value.replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/').replace('@@@', '/');
+###     var key = CryptoJS.enc.Utf8.parse(this.keys);
+###     var iv = CryptoJS.enc.Utf8.parse(this.keys);
+###     var decrypted = CryptoJS.AES.decrypt(value, key, {
+###       keySize: 128 / 8,
+###       iv: iv,
+###       mode: CryptoJS.mode.CBC,
+###       padding: CryptoJS.pad.Pkcs7
+###     });
 
-    return decrypted.toString(CryptoJS.enc.Utf8).trim();
-  }
-}
+###     return decrypted.toString(CryptoJS.enc.Utf8).trim();
+###   }
+### }
 
