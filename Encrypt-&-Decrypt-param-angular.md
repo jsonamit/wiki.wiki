@@ -1,4 +1,4 @@
-**Encrypt & Decrypt param using angular**
+## **Encrypt & Decrypt param using angular**
 
 ### import { Injectable } from '@angular/core';
 ### import * as CryptoJS from 'crypto-js';
