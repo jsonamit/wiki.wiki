@@ -1,7 +1,15 @@
-**`step one.`**
+**Steps 1**
 
 **npm install crypto-js --save**
 **npm install @types/crypto-js –save**
+
+**Steps 2 - Add the script path in “angular.json” file.**
+
+### "scripts": [
+###               "../node_modules/crypto-js/crypto-js.js"
+###             ]
+
+**Steps 3**
 
 ### import { Injectable } from '@angular/core';
 ### import * as CryptoJS from 'crypto-js';
