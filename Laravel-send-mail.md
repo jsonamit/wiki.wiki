@@ -1,1 +1,0 @@
-[laravel mail](https://laravel.com/docs/5.2/mail)
